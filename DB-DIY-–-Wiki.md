@@ -1,7 +1,11 @@
 # FunOrder 2 - DB DIY
 
 ## How to choose proteomes
-The choice of the proteomes depends on the degree of phylogenetic depth desired. If one is interested in the co-evolution within a specific phylum, the number of proteomes representing a single genus should be reduced to below 20 (better 5-10). This is due to the same reason of a maximum of 20 homologous sequences used for inferring the phylogenetic tree. In this case, too many closely related proteomes might interfere with the goal of observing a more broad view of the protein family co-evolution. Further, proteomes should be chosen based on high quality gene predictions (functional annotations are not necessary), preferably based on RNAseq data, and considering the phylogenetic distance and the degree of tree of life representation. The proteomes need to be in the format of protein fasta files.
+The choice of the proteomes depends on the degree of phylogenetic depth desired. If one is interested in the co-evolution within a specific phylum, the number of proteomes representing a single genus should be reduced to below 20 (better 5-10). This is due to the reason of a maximum of 20 homologous sequences used for inferring the phylogenetic tree. In this case, too many closely related proteomes might interfere with the goal of observing a more broad view of the protein family co-evolution. Further, proteomes should be chosen based on high quality gene predictions (functional annotations are not necessary), preferably based on RNAseq data, and considering the phylogenetic distance and the degree of tree of life representation. The proteomes need to be in the format of protein fasta files.
+
+See our publications for further details on how to choose proteomes:
+
+**FunOrder 2.0 – a fully automated method for the identification of co-evolved genes**
 
 ## How to prepare proteomes
 After choosing the set of proteomes (in fasta format) they have to be prepared before they can be combined to a database compatible with FunOrder 2.0. The first step is to give each proteome a unique identifier, by still preserving a uniqueness for each amino acid sequence. This can be achieved with following command:
