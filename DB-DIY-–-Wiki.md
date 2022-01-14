@@ -60,6 +60,6 @@ We provide a set of known analyzed secondary metabolite biosynthetic gene cluste
 
 See our publications for further details on how to test your database:
 
-**FunOrder 2.0 – a fully automated method for the identification of co-evolved genes**
+**FunOrder 2.0 – a fully automated method for the identification of co-evolved genes** Gabriel A Vignolle, Robert L Mach, Astrid R Mach-Aigner, Christian Derntl bioRxiv 2022.01.10.475597; doi: https://doi.org/10.1101/2022.01.10.475597
 
 Vignolle GA, Schaffer D, Zehetner L, Mach RL, Mach-Aigner AR, Derntl C (2021) **FunOrder: A robust and semi-automated method for the identification of essential biosynthetic genes through computational molecular co-evolution.** PLoS Comput Biol 17(9): e1009372. doi: https://doi.org/10.1371/journal.pcbi.1009372
