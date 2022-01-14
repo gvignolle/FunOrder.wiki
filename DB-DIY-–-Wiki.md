@@ -5,7 +5,7 @@ The choice of the proteomes depends on the degree of phylogenetic depth desired.
 
 See our publications for further details on how to choose proteomes:
 
-**FunOrder 2.0 – a fully automated method for the identification of co-evolved genes**
+**FunOrder 2.0 – a fully automated method for the identification of co-evolved genes** Gabriel A Vignolle, Robert L Mach, Astrid R Mach-Aigner, Christian Derntl bioRxiv 2022.01.10.475597; doi: https://doi.org/10.1101/2022.01.10.475597
 
 ## How to prepare proteomes
 After choosing the set of proteomes (in fasta format) they have to be prepared before they can be combined to a database compatible with FunOrder 2.0. The first step is to give each proteome a unique identifier, by still preserving a uniqueness for each amino acid sequence. This can be achieved with following command:
